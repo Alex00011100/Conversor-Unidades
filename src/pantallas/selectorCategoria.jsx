@@ -7,6 +7,7 @@ export default function SelectorCategoria() {
     <div className="card">
       <h1 className="titulo-App">Conversor de Unidades 3000</h1>
       <div className="grid-categorias">
+        {/* Mapeamos las categorías de unidades para crear una tarjeta por cada una */}
         {Object.entries(categoriasUnidades).map(([key, cat]) => (
           <TarjetaCategoria
             key={key}
